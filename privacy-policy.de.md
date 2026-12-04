@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**Stand: 03.12.2026**
+**Stand: 04.12.2026**
 
 KERN ist eine App für innere Arbeit - und hier geht es in erster Linie um persönliche Dinge. Deshalb behandeln wir deine Daten so, wie wir selbst behandelt werden wollen: respektvoll.
 
@@ -201,7 +201,7 @@ Wenn du dich mit Apple Sign-In anmeldest, wickelt Apple den Login ab. Apple sieh
 
 Auf Android ist Google der Plattform-Anbieter. Dabei verarbeitet Google einige Daten in eigener Verantwortung:
 
-- **Käufe und Abos** laufen über Google Play. Deine Zahlungsdaten bleiben bei Google, wir sehen sie nicht.
+- **Käufe und Abos** laufen über Google Play. Deine Zahlungsdaten bleiben bei Google, wir sehen sie nicht. Für Käufe steckt in KERN Googles Bezahl-Baustein (Google Play Billing Library). Er meldet Google technische Angaben, zum Beispiel App-Version, Gerätemodell, Android-Version, Sprache und Region, Zeitzone, Mobilfunkanbieter und Art der Netzverbindung. Das passiert auch ohne Kauf, sobald KERN sich mit Google Play verbindet.
 - **Anmeldung mit Google:** Meldest du dich mit Google an, wickelt Google die Anmeldung ab. Google sieht dabei, dass du KERN nutzt, nicht, was du eingibst. Was wir davon speichern, steht in Abschnitt 2.b. Löschst du dein Konto, löschen wir bei uns auch die Verknüpfung mit Google. In deinem Google-Konto kann KERN danach noch als verknüpfte App stehen. Entfernen kannst du das unter [myaccount.google.com/linkedapps](https://myaccount.google.com/linkedapps) im Bereich „Über Google anmelden“.
 - **Block Store:** Deinen Backup-Schlüssel und deine Anmeldung legt KERN zusätzlich im Block Store der Google Play-Dienste auf deinem Gerät ab (Abschnitte 2.c und 6). In Googles Cloud lädt KERN diese Einträge nicht hoch.
 - **Spracheingabe auf Android:** Wenn du statt zu tippen sprichst, nutzt KERN den Spracherkennungsdienst deines Geräts, meist den von Google. Je nach Gerät und Einstellungen wandelt er deine Sprache direkt auf dem Gerät oder auf den Servern seines Anbieters in Text um. KERN speichert keine Audioaufnahmen, nur der erkannte Text landet in deinem Eingabefeld. Die Spracheingabe ist freiwillig, Android fragt vorher nach deiner Erlaubnis für das Mikrofon.

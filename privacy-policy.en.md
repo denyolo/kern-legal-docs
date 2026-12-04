@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 3, 2026**
+**Last updated: December 4, 2026**
 
 KERN is an app for inner work - and this is first and foremost about personal things. So we handle your data the way we'd want ours handled: respectfully.
 
@@ -203,7 +203,7 @@ If you sign in with Apple Sign-In, Apple handles the login. Apple sees only that
 
 On Android, Google is the platform provider. Google processes some data under its own responsibility:
 
-- **Purchases and subscriptions** run through Google Play. Your payment details stay with Google, we don't see them.
+- **Purchases and subscriptions** run through Google Play. Your payment details stay with Google, we don't see them. For purchases, KERN includes Google's payment component (Google Play Billing Library). It reports technical information to Google, for example app version, device model, Android version, language and region, time zone, mobile carrier and type of network connection. This also happens without a purchase, as soon as KERN connects to Google Play.
 - **Sign in with Google:** If you sign in with Google, Google handles the sign-in. Google sees that you use KERN, not what you input. What we store from it is in section 2.b. If you delete your account, we also delete the link with Google at our end. KERN may then still be listed as a linked app in your Google Account. You can remove it at [myaccount.google.com/linkedapps](https://myaccount.google.com/linkedapps) under "Sign in with Google".
 - **Block Store:** KERN additionally keeps your backup key and your sign-in in Block Store of Google Play services on your device (sections 2.c and 6). KERN doesn't upload these entries to Google's cloud.
 - **Voice input on Android:** If you speak instead of typing, KERN uses your device's speech recognition service, usually Google's. Depending on your device and settings, it converts your speech to text directly on the device or on its provider's servers. KERN doesn't store any audio recordings; only the recognized text ends up in your input field. Voice input is optional; Android asks for your permission for the microphone first.
