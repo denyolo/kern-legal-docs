@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 4, 2026**
+**Last updated: December 9, 2026**
 
 KERN is an app for inner work - and this is first and foremost about personal things. So we handle your data the way we'd want ours handled: respectfully.
 
@@ -153,7 +153,7 @@ We store the report with Supabase (EU) without your identifier, and it is not li
 - To reply to you and handle your request when you write to us (see section 4)
 - For nothing else
 
-**We don't use your data for advertising. We don't sell it. We don't train AI on your content.**
+**We don't use your data from the app for advertising. We don't sell any data. We don't train AI on your content.**
 
 **In plain words:** What you write in KERN is encrypted in the cloud, and only you have the key. We can't read it there either. Otherwise your text only becomes readable for Anthropic when the AI answers you (our server only passes it on for that and doesn't store it, and Anthropic usually deletes it within 30 days), and for the provider of your device's speech recognition (on the iPhone Apple, on Android usually Google) when you dictate it. Neither gets a name, an email or an identifier from us. What we evaluate ourselves are numbers, never your content. The only thing we can read is an AI reply you explicitly include when reporting it (section 2.e).
 
@@ -161,7 +161,7 @@ Legal bases: What KERN needs for its functions (account, usage limits, subscript
 
 ## 4. Who sees your data?
 
-We work with three processors: Supabase, Anthropic and RevenueCat. These are the only external parties that technically process your data from the app on our behalf. In addition, Apple and Google as platform providers process some data under their own responsibility, and Apple also hosts our email inbox (see below).
+We work with three processors: Supabase, Anthropic and RevenueCat. These are the only external parties that technically process your data from the app on our behalf. In addition, Apple and Google as platform providers process some data under their own responsibility, and Apple also hosts our email inbox (see below). For the website and the newsletter, Vercel and Keila are added, see section 12.
 
 ### Supabase (EU)
 
@@ -247,6 +247,7 @@ Schema publicly visible in our Legal repo: [migrations/0005_usage_events.sql](ht
 - **Local on your device**: as long as you have the app installed. Uninstalling makes the operating system delete the app data. On the iPhone, two small entries remain in the keychain: your sign-in (so your account is back after reinstalling) and - once KERN has encrypted anything for the cloud, which can happen even before your backup choice - your backup key in your iCloud Keychain. It stays even if you later choose "Nur auf diesem Gerät" (Only on this device). On Android, small entries remain in Block Store of Google Play services after uninstalling only if your device's Google backup is on: your sign-in, your backup key and, if there were any, earlier backup keys. The sign-in includes a marker KERN derives from your device. It never goes to us and makes sure only this device uses the sign-in. If you clear KERN's data in Android's settings ("Clear storage" or "Clear data", depending on the device), these entries are gone too. Everything else KERN stores on your device is not included by Android in your Google backup or in a move to a new device.
 - **In the cloud (if active)**: as long as your account exists. An anonymous account (not secured with Apple or Google) that hasn't been used for 24 months and has neither a running subscription nor an unlock is deleted, along with its entries in the cloud and the data about its sign-ins. If you choose "Konto löschen" (Delete account) at the very bottom of Einstellungen (Settings), we delete your account with all content, on your device and in the cloud: your entries, your usage counters, your subscription status with us, the data about your sign-ins and - if present - the link with Apple or Google along with the email address stored for it. If you delete an account secured with Apple on the iPhone, you briefly confirm the deletion with Apple. We then also end Sign in with Apple for KERN at Apple, and KERN disappears from your "Sign in with Apple" list (section 4, Apple). If you don't confirm or it doesn't work right then, we delete your account anyway, and KERN shows you where to remove it there yourself. If your account is secured with Google, we delete the link with Google only at our end. You remove KERN from your Google Account yourself if you like (section 4, Google). If you delete on Android an account that's also secured with Apple, the same applies to Apple: you then remove KERN yourself in your Apple ID settings. If the cleanup of an earlier automatic identifier is still running, KERN takes it along, unless a subscription or unlock is still running under it (section 2.b). If this cleanup doesn't work right away, for example without a connection, KERN tries again the next time you open the app. Our daily database backups and server logs still contain what was deleted for up to 7 days (see below). On the iPhone, your backup key stays in your iCloud Keychain because it applies to all KERN accounts of your Apple ID. On Android, it stays on your device and also applies there to a new account. Anything of your deleted account that it could decrypt then remains with us only in these backups and logs, and after 7 days at the latest not even there.
 - **Reported AI replies (section 2.e)**: 12 months, after which the database deletes them automatically. Because a report is not linked to any account, it remains until then even after you delete your account. On request, we find it by the time and delete it earlier.
+- **Newsletter**: as long as you're signed up, details in section 12.
 - **Usage numbers (section 5)**: remain after you delete your account. They contain no content and no user ID in plain text. Because your account no longer exists afterwards, there is no account we could assign them to.
 - **Purchase and subscription data at RevenueCat, Apple and Google**: If you delete your account, we also have your customer record at RevenueCat (your user UUID with purchase history) deleted. One exception for an earlier automatic identifier is in section 2.b. If you're still signed in on a second device, the app on that device can recreate your customer record at RevenueCat under your user UUID; we clean up such leftovers regularly. Receipts and subscriptions stay with Apple or Google, under their terms. If you have an active subscription, please cancel it first where you took it out: a subscription from the App Store in your iPhone settings, a subscription from Google Play in Google Play under "Subscriptions" - deleting your account in KERN does not end it.
 - **Database backups**: So that nothing is lost after a serious technical failure, our database provider Supabase creates a backup of the whole database every day and keeps it for 7 days. A backup is a copy of the database: whatever is encrypted there is also encrypted in the backup. Whatever you delete therefore remains in these backups for up to 7 days and then disappears on its own. A backup is only restored in such an emergency.
@@ -297,14 +298,27 @@ If you enable reminders (optional), your device schedules and shows them itself.
 
 KERN is meant for adults aged 18 and over. If you are younger, please don't use KERN. We don't ask for your age, and we don't knowingly collect data from anyone under 18. You can delete an existing account at any time with "Konto löschen" (Delete account) at the very bottom of Einstellungen (Settings).
 
-## 12. Website and waitlist
+## 12. Website, waitlist and newsletter
 
 This policy also applies to our website getkern.app.
 
 - **Hosting:** The website is hosted by Vercel (USA). Like any web server, Vercel processes technical data such as your IP address and browser when you visit, so the page reaches you and runs securely. The basis is our legitimate interest in a working website (Art. 6(1)(f) GDPR).
 - **Fonts:** They are on our own server. Your browser loads nothing from Google for them.
 - **No cookies, no tracking** on the website.
-- **Android waitlist:** If you enter your email address, we store it with the time and platform in a Google spreadsheet (Google, USA). We use it only for one message once KERN is available for Android, and delete it afterwards. The basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it anytime by emailing datenschutz@getkern.app, and we'll delete your address right away.
+- **Android waitlist:** If you enter your email address, we store it with the time and platform in a Google spreadsheet (Google, USA). We use it only for one message once KERN is available for Android, and delete it afterwards. We send this one message from our mailbox at Apple (iCloud Mail). It also invites you to our newsletter. To get it, you sign up yourself; we don't move your waitlist address into the newsletter. The basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it anytime by emailing datenschutz@getkern.app, and we'll delete your address right away.
+
+### Newsletter
+
+At getkern.app/post you can sign up for „Post von Dennis“, our newsletter (in German). Dennis Lisk, the founder of KERN, usually writes once a month about what's on his mind, what's new in KERN and where else he talks about inner work, plus a short meditation exercise. Now and then there's an offer, only ever for KERN, for example a discount on the KERN subscription.
+
+- **Sign-up with confirmation:** You only enter your email address. You then get an email with a link, and you're only signed up once you click it. That way nobody can sign you up without your knowledge.
+- **What we store:** your email address, when you signed up and when you confirmed, and your IP address when you confirm. Keila also keeps a sending log: which emails were sent to you and whether one couldn't be delivered. We don't ask for your name, and the address is not linked to your account in the app.
+- **Who processes the data:** Keila (Keila GmbH, Seybothenreuth, Germany) manages the addresses and sends the letters on our behalf. We have a data processing agreement with Keila under Art. 28 GDPR. Data is stored in Germany and France and sent via Amazon Web Services in Frankfurt. Your sign-up first reaches our website at Vercel, in Frankfurt, which passes your address straight to Keila without storing it.
+- **No per-person tracking:** We don't measure whether you open a letter or click links in it. The letters contain no tracking pixels, and links go straight to their destination.
+- **Basis:** your consent (Art. 6(1)(a) GDPR). We keep the time of your confirmation as proof of your consent (Art. 7(1) GDPR). Your IP address at confirmation serves as proof of your sign-up and protects against misuse (our legitimate interest, Art. 6(1)(f) GDPR).
+- **Unsubscribing:** anytime via the link at the end of every letter or by emailing datenschutz@getkern.app. After that you won't get any more letters.
+- **How long:** as long as you're signed up. If you unsubscribe, we delete your address within a month at the latest. If you don't confirm your sign-up, it expires after 30 days. After 30 days, Keila deletes your IP address and, from the sending log, your address and the content of each email.
+- **Replies:** If you reply to a letter, your email lands in our mailbox at Apple (iCloud Mail), as described in section 4.
 
 ## 13. Changes to this policy
 

@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**Stand: 04.12.2026**
+**Stand: 09.12.2026**
 
 KERN ist eine App für innere Arbeit - und hier geht es in erster Linie um persönliche Dinge. Deshalb behandeln wir deine Daten so, wie wir selbst behandelt werden wollen: respektvoll.
 
@@ -151,7 +151,7 @@ Wir speichern die Meldung bei Supabase (EU) ohne deine Kennung, sie ist mit kein
 - Um dir zu antworten und dein Anliegen zu bearbeiten, wenn du uns schreibst (siehe Abschnitt 4)
 - Für nichts anderes
 
-**Wir nutzen deine Daten nicht für Werbung. Wir verkaufen sie nicht. Wir trainieren keine KI auf deinen Inhalten.**
+**Wir nutzen deine Daten aus der App nicht für Werbung. Wir verkaufen keine Daten. Wir trainieren keine KI auf deinen Inhalten.**
 
 **In einfachen Worten:** Was du in KERN schreibst, liegt in der Cloud verschlüsselt, den Schlüssel hast nur du. Auch wir können es dort nicht lesen. Lesbar wird dein Text sonst nur für Anthropic, wenn die KI dir antwortet (unser Server reicht ihn dafür nur weiter und speichert ihn nicht, Anthropic löscht ihn in der Regel innerhalb von 30 Tagen), und für den Anbieter der Spracherkennung deines Geräts (am iPhone Apple, auf Android meist Google), wenn du ihn einsprichst. Einen Namen, eine E-Mail oder eine Kennung bekommen beide dabei nicht von uns. Was wir selbst auswerten, sind Zahlen, nie deine Inhalte. Lesen können wir nur eine KI-Antwort, die du uns beim Melden ausdrücklich mitschickst (Abschnitt 2.e).
 
@@ -159,7 +159,7 @@ Rechtsgrundlagen: Was KERN für seine Funktionen braucht (Konto, Nutzungsgrenzen
 
 ## 4. Wer bekommt deine Daten zu sehen?
 
-Wir arbeiten mit drei Auftragsverarbeitern: Supabase, Anthropic und RevenueCat. Das sind die einzigen externen Stellen, die deine Daten aus der App in unserem Auftrag technisch verarbeiten. Daneben verarbeiten Apple und Google als Plattform-Anbieter einige Daten in eigener Verantwortung, und bei Apple liegt auch unser E-Mail-Postfach (siehe unten).
+Wir arbeiten mit drei Auftragsverarbeitern: Supabase, Anthropic und RevenueCat. Das sind die einzigen externen Stellen, die deine Daten aus der App in unserem Auftrag technisch verarbeiten. Daneben verarbeiten Apple und Google als Plattform-Anbieter einige Daten in eigener Verantwortung, und bei Apple liegt auch unser E-Mail-Postfach (siehe unten). Für die Website und den Newsletter kommen Vercel und Keila dazu, siehe Abschnitt 12.
 
 ### Supabase (EU)
 
@@ -245,6 +245,7 @@ Schema einsehbar im öffentlichen Legal-Repo: [migrations/0005_usage_events.sql]
 - **Lokal auf deinem Gerät**: solange du die App installiert hast. Beim Deinstallieren löscht das Betriebssystem die App-Daten. Am iPhone bleiben dabei im Schlüsselbund zwei kleine Einträge erhalten: deine Anmeldung (damit dein Konto nach einer Neuinstallation wieder da ist) und - sobald KERN einmal etwas für die Cloud verschlüsselt hat, was auch schon vor deiner Backup-Wahl passieren kann - dein Backup-Schlüssel in deinem iCloud-Schlüsselbund. Er bleibt auch, wenn du danach „Nur auf diesem Gerät“ wählst. Auf Android bleiben beim Deinstallieren nur dann kleine Einträge im Block Store der Google Play-Dienste erhalten, wenn die Google-Sicherung deines Geräts eingeschaltet ist: deine Anmeldung, dein Backup-Schlüssel und, falls es welche gab, frühere Backup-Schlüssel. Zur Anmeldung gehört ein Kennzeichen, das KERN aus deinem Gerät ableitet. Es geht nie an uns und sorgt dafür, dass nur dieses Gerät die Anmeldung nutzt. Löschst du in den Android-Einstellungen die Daten von KERN (je nach Gerät „Speicher löschen“ oder „Daten löschen“), sind auch diese Einträge weg. Alles andere, was KERN auf deinem Gerät speichert, nimmt Android weder in deine Google-Sicherung noch beim Umzug auf ein neues Gerät mit.
 - **In der Cloud (wenn aktiv)**: solange dein Konto existiert. Ein anonymes Konto (nicht mit Apple oder Google gesichert), das 24 Monate lang nicht genutzt wurde und unter dem weder ein Abo noch eine Freischaltung läuft, löschen wir mit seinen Einträgen in der Cloud und den Angaben zu seinen Anmeldungen. Wählst du ganz unten in den Einstellungen „Konto löschen“, löschen wir dein Konto mit allen Inhalten, auf deinem Gerät und in der Cloud: deine Einträge, deine Nutzungszähler, deinen Abo-Status bei uns, die Angaben zu deinen Anmeldungen und - falls vorhanden - die Verknüpfung mit Apple oder Google samt der dafür gespeicherten E-Mail-Adresse. Löschst du am iPhone ein mit Apple gesichertes Konto, bestätigst du das Löschen kurz bei Apple. Dann beenden wir auch bei Apple die Anmeldung mit Apple für KERN, und KERN verschwindet aus deiner Liste „Mit Apple anmelden“ (Abschnitt 4, Apple). Bestätigst du nicht oder klappt es gerade nicht, löschen wir dein Konto trotzdem, und KERN zeigt dir, wo du es dort selbst entfernst. Ist dein Konto mit Google gesichert, löschen wir die Verknüpfung mit Google nur bei uns. In deinem Google-Konto entfernst du KERN bei Bedarf selbst (Abschnitt 4, Google). Löschst du auf Android ein Konto, das auch mit Apple gesichert ist, gilt das ebenso für Apple: KERN entfernst du dann selbst in den Einstellungen deiner Apple-ID. Läuft das Aufräumen einer früheren automatischen Kennung noch, nimmt KERN sie dabei mit, außer unter ihr läuft noch ein Abo oder eine Freischaltung (Abschnitt 2.b). Klappt dieses Aufräumen gerade nicht, etwa ohne Netz, versucht KERN es beim nächsten Öffnen der App noch einmal. In unseren täglichen Datenbank-Sicherungen und Server-Protokollen steckt das Gelöschte noch bis zu 7 Tage (siehe unten). Am iPhone bleibt dein Backup-Schlüssel in deinem iCloud-Schlüsselbund, weil er für alle KERN-Konten deiner Apple-ID gilt. Auf Android bleibt er auf deinem Gerät und gilt dort auch für ein neues Konto. Was er von deinem gelöschten Konto entschlüsseln könnte, gibt es danach bei uns nur noch in diesen Sicherungen und Protokollen, nach spätestens 7 Tagen auch dort nicht mehr.
 - **Gemeldete KI-Antworten (Abschnitt 2.e)**: 12 Monate, danach löscht die Datenbank sie automatisch. Weil eine Meldung mit keinem Konto verknüpft ist, bleibt sie auch nach dem Löschen deines Kontos bis dahin bestehen. Auf Wunsch suchen wir sie über den Zeitpunkt heraus und löschen sie früher.
+- **Newsletter**: solange du angemeldet bist, Einzelheiten in Abschnitt 12.
 - **Nutzungszahlen (Abschnitt 5)**: bleiben auch nach dem Löschen deines Kontos bestehen. Sie enthalten keine Inhalte und keine User-ID im Klartext. Weil dein Konto danach nicht mehr existiert, gibt es kein Konto mehr, dem wir sie zuordnen könnten.
 - **Kauf- und Abo-Daten bei RevenueCat, Apple und Google**: Wenn du dein Konto löschst, lassen wir auch deinen Kunden-Eintrag bei RevenueCat (deine User-UUID mit Kaufhistorie) löschen. Eine Ausnahme für eine frühere automatische Kennung steht in Abschnitt 2.b. Bist du auf einem zweiten Gerät noch angemeldet, kann die App auf diesem Gerät deinen Kunden-Eintrag bei RevenueCat unter deiner User-UUID neu anlegen; solche Reste räumen wir regelmäßig auf. Kaufbelege und Abo bleiben bei Apple bzw. Google, nach deren Bedingungen. Ein laufendes Abo kündigst du bitte vorher dort, wo du es abgeschlossen hast: ein Abo aus dem App Store in den Einstellungen deines iPhones, ein Abo aus Google Play in Google Play unter „Abos“ - das Löschen in KERN beendet es nicht.
 - **Datenbank-Sicherungen**: Damit bei einem schweren technischen Fehler nichts verloren geht, legt unser Datenbank-Anbieter Supabase jeden Tag eine Sicherung der gesamten Datenbank an und bewahrt sie 7 Tage auf. Eine Sicherung ist eine Kopie der Datenbank: Was dort verschlüsselt liegt, ist auch in der Sicherung verschlüsselt. Was du löschst, steckt deshalb noch bis zu 7 Tage in diesen Sicherungen und verschwindet danach von selbst. Zurückgespielt wird eine Sicherung nur in einem solchen Notfall.
@@ -295,14 +296,27 @@ Wenn du Erinnerungen aktivierst (optional), plant und zeigt sie dein Gerät selb
 
 KERN richtet sich an Erwachsene ab 18 Jahren. Bist du jünger, nutze KERN bitte nicht. Wir fragen kein Alter ab und erheben wissentlich keine Daten von Kindern und Jugendlichen. Ein bestehendes Konto kannst du jederzeit ganz unten in den Einstellungen löschen.
 
-## 12. Website und Warteliste
+## 12. Website, Warteliste und Newsletter
 
 Diese Erklärung gilt auch für unsere Website getkern.app.
 
 - **Hosting:** Die Website liegt bei Vercel (USA). Wie bei jedem Webserver verarbeitet Vercel beim Aufruf technische Angaben wie deine IP-Adresse und deinen Browser, damit die Seite ankommt und sicher läuft. Grundlage ist unser berechtigtes Interesse an einer funktionierenden Website (Art. 6 Abs. 1 lit. f DSGVO).
 - **Schriften:** Sie liegen auf unserem eigenen Server. Dein Browser lädt dafür nichts von Google.
 - **Keine Cookies, kein Tracking** auf der Website.
-- **Warteliste für Android:** Trägst du deine E-Mail-Adresse ein, speichern wir sie mit Zeitpunkt und Plattform in einer Google-Tabelle (Google, USA). Wir nutzen sie nur für eine Nachricht, sobald KERN für Android da ist, und löschen sie danach. Grundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit per Mail an datenschutz@getkern.app widerrufen, dann löschen wir deine Adresse sofort.
+- **Warteliste für Android:** Trägst du deine E-Mail-Adresse ein, speichern wir sie mit Zeitpunkt und Plattform in einer Google-Tabelle (Google, USA). Wir nutzen sie nur für eine Nachricht, sobald KERN für Android da ist, und löschen sie danach. Diese eine Nachricht schicken wir aus unserem Postfach bei Apple (iCloud Mail). Sie lädt dich auch zu unserem Newsletter ein. Anmelden musst du dich dafür selbst, deine Adresse aus der Warteliste übernehmen wir nicht. Grundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit per Mail an datenschutz@getkern.app widerrufen, dann löschen wir deine Adresse sofort.
+
+### Newsletter
+
+Auf getkern.app/post kannst du „Post von Dennis“ bestellen, unseren Newsletter. Dennis Lisk, der Gründer von KERN, schreibt dir in der Regel einmal im Monat: was ihn gerade beschäftigt, was neu ist in KERN und wo er sonst über innere Arbeit spricht, dazu eine kleine Meditationsübung. Ab und zu ist ein Angebot dabei, und zwar nur für KERN, zum Beispiel ein Rabatt auf das KERN-Abo.
+
+- **Anmelden mit Bestätigung:** Du gibst nur deine E-Mail-Adresse ein. Danach bekommst du eine Mail mit einem Link, und erst mit deinem Klick darauf bist du angemeldet. So kann dich niemand ohne dein Wissen eintragen.
+- **Was wir speichern:** deine E-Mail-Adresse, wann du dich angemeldet und wann du bestätigt hast, und beim Bestätigen deine IP-Adresse. Dazu führt Keila ein Versandprotokoll: welche Mails an dich gingen und ob eine nicht zugestellt werden konnte. Einen Namen fragen wir nicht ab, und mit deinem Konto in der App ist die Adresse nicht verknüpft.
+- **Wer die Daten verarbeitet:** Die Adressen verwaltet und die Briefe verschickt Keila (Keila GmbH, Seybothenreuth, Deutschland) in unserem Auftrag. Mit Keila haben wir einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO. Gespeichert wird in Deutschland und Frankreich, verschickt über Amazon Web Services in Frankfurt. Deine Anmeldung nimmt zuerst unsere Website bei Vercel entgegen, in Frankfurt, und gibt deine Adresse direkt an Keila weiter, ohne sie zu speichern.
+- **Keine Messung pro Person:** Wir messen nicht, ob du einen Brief öffnest oder Links darin anklickst. Die Briefe enthalten keine Zählpixel, und Links führen direkt zu ihrem Ziel.
+- **Grundlage:** deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Den Zeitpunkt deiner Bestätigung bewahren wir als Nachweis deiner Einwilligung auf (Art. 7 Abs. 1 DSGVO). Deine IP-Adresse beim Bestätigen dient dem Nachweis deiner Anmeldung und dem Schutz vor Missbrauch (unser berechtigtes Interesse, Art. 6 Abs. 1 lit. f DSGVO).
+- **Abmelden:** jederzeit über den Link am Ende jedes Briefs oder per Mail an datenschutz@getkern.app. Danach bekommst du keine Post mehr.
+- **Wie lange:** solange du angemeldet bist. Meldest du dich ab, löschen wir deine Adresse spätestens nach einem Monat. Bestätigst du deine Anmeldung nicht, verfällt sie nach 30 Tagen. Nach 30 Tagen löscht Keila deine IP-Adresse und aus dem Versandprotokoll deine Adresse und den Inhalt jeder Mail.
+- **Antworten:** Antwortest du auf einen Brief, landet deine Mail in unserem Postfach bei Apple (iCloud Mail), wie in Abschnitt 4 beschrieben.
 
 ## 13. Änderungen dieser Erklärung
 
