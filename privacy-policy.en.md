@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 9, 2026**
+**Last updated: December 14, 2026**
 
 KERN is an app for inner work - and this is first and foremost about personal things. So we handle your data the way we'd want ours handled: respectfully.
 
@@ -298,14 +298,13 @@ If you enable reminders (optional), your device schedules and shows them itself.
 
 KERN is meant for adults aged 18 and over. If you are younger, please don't use KERN. We don't ask for your age, and we don't knowingly collect data from anyone under 18. You can delete an existing account at any time with "Konto löschen" (Delete account) at the very bottom of Einstellungen (Settings).
 
-## 12. Website, waitlist and newsletter
+## 12. Website and newsletter
 
 This policy also applies to our website getkern.app.
 
 - **Hosting:** The website is hosted by Vercel (USA). Like any web server, Vercel processes technical data such as your IP address and browser when you visit, so the page reaches you and runs securely. The basis is our legitimate interest in a working website (Art. 6(1)(f) GDPR).
 - **Fonts:** They are on our own server. Your browser loads nothing from Google for them.
 - **No cookies, no tracking** on the website.
-- **Android waitlist:** If you enter your email address, we store it with the time and platform in a Google spreadsheet (Google, USA). We use it only for one message once KERN is available for Android, and delete it afterwards. We send this one message from our mailbox at Apple (iCloud Mail). It also invites you to our newsletter. To get it, you sign up yourself; we don't move your waitlist address into the newsletter. The basis is your consent (Art. 6(1)(a) GDPR). You can withdraw it anytime by emailing datenschutz@getkern.app, and we'll delete your address right away.
 
 ### Newsletter
 

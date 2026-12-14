@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**Stand: 09.12.2026**
+**Stand: 14.12.2026**
 
 KERN ist eine App für innere Arbeit - und hier geht es in erster Linie um persönliche Dinge. Deshalb behandeln wir deine Daten so, wie wir selbst behandelt werden wollen: respektvoll.
 
@@ -296,14 +296,13 @@ Wenn du Erinnerungen aktivierst (optional), plant und zeigt sie dein Gerät selb
 
 KERN richtet sich an Erwachsene ab 18 Jahren. Bist du jünger, nutze KERN bitte nicht. Wir fragen kein Alter ab und erheben wissentlich keine Daten von Kindern und Jugendlichen. Ein bestehendes Konto kannst du jederzeit ganz unten in den Einstellungen löschen.
 
-## 12. Website, Warteliste und Newsletter
+## 12. Website und Newsletter
 
 Diese Erklärung gilt auch für unsere Website getkern.app.
 
 - **Hosting:** Die Website liegt bei Vercel (USA). Wie bei jedem Webserver verarbeitet Vercel beim Aufruf technische Angaben wie deine IP-Adresse und deinen Browser, damit die Seite ankommt und sicher läuft. Grundlage ist unser berechtigtes Interesse an einer funktionierenden Website (Art. 6 Abs. 1 lit. f DSGVO).
 - **Schriften:** Sie liegen auf unserem eigenen Server. Dein Browser lädt dafür nichts von Google.
 - **Keine Cookies, kein Tracking** auf der Website.
-- **Warteliste für Android:** Trägst du deine E-Mail-Adresse ein, speichern wir sie mit Zeitpunkt und Plattform in einer Google-Tabelle (Google, USA). Wir nutzen sie nur für eine Nachricht, sobald KERN für Android da ist, und löschen sie danach. Diese eine Nachricht schicken wir aus unserem Postfach bei Apple (iCloud Mail). Sie lädt dich auch zu unserem Newsletter ein. Anmelden musst du dich dafür selbst, deine Adresse aus der Warteliste übernehmen wir nicht. Grundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO). Du kannst sie jederzeit per Mail an datenschutz@getkern.app widerrufen, dann löschen wir deine Adresse sofort.
 
 ### Newsletter
 
