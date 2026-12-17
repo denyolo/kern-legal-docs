@@ -1,6 +1,6 @@
 # KERN - Admin Code of Conduct
 
-**Stand: 09.11.2026**
+**Stand: 17.12.2026**
 **Gilt für: Dennis Lisk und alle künftigen KERN-Team-Mitglieder mit technischem Datenzugriff**
 
 ---
@@ -26,7 +26,7 @@ c) **Löschen, Reparieren und Datenminimierung ohne Lesen** - wenn Daten gelösc
 - Ich lese keine Inhalte. Ich arbeite nur mit Kennungen, Zeitstempeln, Zählungen, Längen, Ja/Nein-Angaben ohne Inhalt (z.B. ob ein Feld leer ist, ob ein Konto anonym oder mit Apple verknüpft ist, ob ein Abo oder eine Freischaltung aktiv ist) und der Frage, ob ein Wert mit `k1:` beginnt, also verschlüsselt ist. Die Abfragen geben dabei nie Text aus, nur Zahlen, Zeitpunkte, Kennungen oder Ja/Nein.
 - Die pseudonymisierten Nutzungszahlen darf ich einzelnen Konten nur in den vier Fällen zuordnen, die auch die Datenschutzerklärung nennt (dort Abschnitt 5): um ein gespaltenes Konto zu finden (nur Kennungen und Zeitpunkte, nur für diese Reparatur), wenn die Person es selbst verlangt (Auskunft, Widerspruch, Löschung - dann nur ihre eigenen Einträge, nur dafür), wenn mich ein Gericht oder eine Behörde dazu verpflichtet (wie in 2b) und für Summen über alle Käufer (siehe Abschnitt 3 unten). Gebe ich Einträge heraus (an die Person bei einer Auskunft, an das Gericht oder die Behörde bei einer Anordnung), gilt dafür 2a bzw. 2b.
 - Vorher prüfe ich, dass eine aktuelle Sicherung existiert, und probiere den Lauf so aus, dass er nichts verändert (Probelauf oder Rücknahme am Ende). Wo es keine Sicherung gibt (Kunden-Reste bei RevenueCat), lösche ich nur nach einem Probelauf und einer ausdrücklichen Bestätigung, und Einträge mit aktivem Premium bleiben stehen.
-- Ganze Konten lösche ich auf diesem Weg nur auf Wunsch der Person oder wenn KERN es bei einem Konto-Wechsel aufgeräumt hat, es nur wegen eines Abos oder einer Freischaltung stehen blieb und beides nicht mehr aktiv ist, oder wenn ein anonymes Konto 24 Monate lang nicht genutzt wurde und kein Abo und keine Freischaltung trägt; sonst entferne ich nur die betroffenen Einträge.
+- Ganze Konten lösche ich auf diesem Weg nur auf Wunsch der Person oder wenn KERN es bei einem Konto-Wechsel aufgeräumt hat, es nur wegen eines Abos oder einer Freischaltung stehen blieb und beides nicht mehr aktiv ist, oder wenn ein anonymes Konto 24 Monate lang nicht genutzt wurde (als Nutzung zählt jede Verbindung der App mit dem Server) und kein Abo und keine Freischaltung trägt; sonst entferne ich nur die betroffenen Einträge.
 - Jeder Lauf wird protokolliert: Datum, Zweck, Umfang (wie viele Konten und Einträge) und Freigabe; bei Arbeiten an einzelnen Konten auch deren Kennungen, bei einer Reparatur zusätzlich die Kennungen der umgehängten Einträge, damit sich der Lauf rückgängig machen lässt. Bei Kunden-Resten bei RevenueCat, deren Konto es bei KERN schon nicht mehr gibt, halte ich nur die Zahlen fest. Das Protokoll enthält keine Inhalte, liegt nicht im öffentlichen Repo und bleibt auch bestehen, wenn ein betroffenes Konto später gelöscht wird.
 
 **Gemeldete KI-Antworten (seit Version 1.3.0, Tabelle `ai_reports`):** Sie sind mit keinem Konto verknüpft. Den Text einer KI-Antwort gibt es dort nur, wenn die Person ihn beim Melden ausdrücklich mitgeschickt hat. Diese Texte lese ich nur, um KERNs Antworten zu prüfen und zu verbessern, und ich versuche von mir aus nie, eine Meldung einem Konto oder einer Person zuzuordnen, auch nicht über Server-Protokolle. Bittet jemand darum, suche ich die Meldung nur über den ungefähren Zeitpunkt und das Gespräch heraus, ohne dafür die Texte zu lesen, und lösche alle, die in Frage kommen. Nach 12 Monaten löscht die Datenbank Meldungen von selbst.
@@ -104,3 +104,4 @@ Wenn ich gegen diese Verpflichtung verstoße, bin ich nicht nur unzuverlässig -
 - Dennis Lisk, Owner KERN - initial Commit, 18.05.2026
 - Ergänzung 03.11.2026: Ausnahme 2c (Löschen, Reparieren und Datenminimierung ohne Lesen), Weg zur KI, ehrlicher Stand zu `pgaudit` und zur Audit-Funktion, aktuelle Begriffe
 - Ergänzung (1.3.0, 09.11.2026): gemeldete KI-Antworten (Einleitung, Abschnitt 2 letzter Absatz, Abschnitt 3 operative Regel, Abschnitt 6 Punkt 3 und der Absatz danach)
+- Ergänzung 17.12.2026: was als Nutzung zählt, wenn ein anonymes Konto nach 24 Monaten gelöscht wird (Abschnitt 2)

@@ -1,6 +1,6 @@
 # KERN - Legal & Privacy Documentation
 
-This repository contains the **publicly auditable legal documentation** for [KERN](https://www.getkern.app/), an iOS app for inner work (reflection, meditation, manifestation).
+This repository contains the **publicly auditable legal documentation** for [KERN](https://www.getkern.app/), an app for inner work on iPhone and Android (reflection, meditation, manifestation).
 
 ## What's here
 

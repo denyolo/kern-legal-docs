@@ -1,6 +1,6 @@
 # KERN - Pseudonymisierte Nutzungs-Metriken (Schema)
 
-**Stand:** 09.11.2026
+**Stand:** 17.12.2026
 **Geltungsbereich:** seit der Beta-Phase (Mai 2026) und darüber hinaus
 
 ---
@@ -212,7 +212,7 @@ Aktuell lässt sich das Erfassen in der App nicht abschalten. Die Einträge enth
 
 Wenn du widersprechen möchtest, schreib uns an datenschutz@getkern.app.
 
-Möchtest du KERN nicht mehr nutzen, kannst du dein Konto ganz unten in den Einstellungen löschen („Konto löschen“). Deine bisherigen `usage_events`-Einträge bleiben danach bestehen, aber es gibt kein Konto mehr, dem wir sie zuordnen könnten (Datenschutzerklärung, Abschnitt 6). Nutzt du KERN danach doch weiter, entstehen neue Einträge unter einer neuen zufälligen User-ID und damit unter einem neuen Pseudonym.
+Möchtest du KERN nicht mehr nutzen, kannst du dein Konto ganz unten in den Einstellungen löschen („Konto löschen“). Deine bisherigen `usage_events`-Einträge bleiben danach bestehen. Deiner früheren Kennung lassen sie sich dann nur zuordnen, solange diese Kennung noch anderswo steht, etwa in unseren Protokollen oder in einer E-Mail von dir, und das tun wir nur in den vier Fällen oben (Datenschutzerklärung, Abschnitte 5 und 6). Nutzt du KERN danach doch weiter, entstehen neue Einträge unter einer neuen zufälligen User-ID und damit unter einem neuen Pseudonym.
 
 ---
 
@@ -221,3 +221,4 @@ Möchtest du KERN nicht mehr nutzen, kannst du dein Konto ganz unten in den Eins
 - **20.05.2026** - Initial. `usage_events`-Tabelle eingeführt mit 8 Event-Typen.
 - **03.11.2026** - Stand nachgezogen: 30 Event-Typen (zuletzt neu: `ai_consent`, Migration 0035), Pseudonymisierung statt „anonym“, die vier eng begrenzten Ausnahmen (Kauf-Auswertung als Summe, Konto-Reparatur, auf Wunsch der Person, rechtliche Pflicht), Konto-Löschen ehrlich beschrieben, `reflection_aborted`, `meditation_completed` und die Onboarding-Felder genauer beschrieben.
 - **(1.3.0, 09.11.2026)** - Spalten `platform` und `app_version` (Migration 0037, ältere Einträge bleiben leer) und das Ereignis `ai_consent_shown` (31 Typen). Gemeldete KI-Antworten liegen nicht hier, sondern ohne Kennung in einer eigenen Tabelle `ai_reports` (Migration 0038, Datenschutzerklärung Abschnitt 2.e).
+- **17.12.2026** - Konto-Löschen genauer: Danach lassen sich die Einträge der früheren Kennung nur zuordnen, solange diese noch anderswo steht, etwa in Protokollen oder in einer E-Mail (Datenschutzerklärung, Abschnitt 6).
