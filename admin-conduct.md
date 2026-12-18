@@ -1,6 +1,6 @@
 # KERN - Admin Code of Conduct
 
-**Stand: 17.12.2026**
+**Stand: 18.12.2026**
 **Gilt für: Dennis Lisk und alle künftigen KERN-Team-Mitglieder mit technischem Datenzugriff**
 
 ---
@@ -30,6 +30,8 @@ c) **Löschen, Reparieren und Datenminimierung ohne Lesen** - wenn Daten gelösc
 - Jeder Lauf wird protokolliert: Datum, Zweck, Umfang (wie viele Konten und Einträge) und Freigabe; bei Arbeiten an einzelnen Konten auch deren Kennungen, bei einer Reparatur zusätzlich die Kennungen der umgehängten Einträge, damit sich der Lauf rückgängig machen lässt. Bei Kunden-Resten bei RevenueCat, deren Konto es bei KERN schon nicht mehr gibt, halte ich nur die Zahlen fest. Das Protokoll enthält keine Inhalte, liegt nicht im öffentlichen Repo und bleibt auch bestehen, wenn ein betroffenes Konto später gelöscht wird.
 
 **Gemeldete KI-Antworten (seit Version 1.3.0, Tabelle `ai_reports`):** Sie sind mit keinem Konto verknüpft. Den Text einer KI-Antwort gibt es dort nur, wenn die Person ihn beim Melden ausdrücklich mitgeschickt hat. Diese Texte lese ich nur, um KERNs Antworten zu prüfen und zu verbessern, und ich versuche von mir aus nie, eine Meldung einem Konto oder einer Person zuzuordnen, auch nicht über Server-Protokolle. Bittet jemand darum, suche ich die Meldung nur über den ungefähren Zeitpunkt und das Gespräch heraus, ohne dafür die Texte zu lesen, und lösche alle, die in Frage kommen. Nach 12 Monaten löscht die Datenbank Meldungen von selbst.
+
+**Widerspruch gegen die Nutzungszahlen (seit Migration 0042, Tabelle `telemetry_optout`):** Nennt mir jemand dafür seine Kennung, setze ich ihren Hash auf die Sperrliste und lösche die bisherigen Einträge unter diesem Hash und die Einträge ohne Hash aus denselben App-Sitzungen. Gibt es das Konto nicht mehr, lösche ich nur. Das mache ich nur mit dem Werkzeug dafür und nach den Regeln aus 2c (Sicherung, Probelauf, Freigabe, Protokoll). Ich sehe dabei nur Zahlen, nie einen Eintrag. Danach speichert die Datenbank für diesen Hash keine Nutzungszahlen mehr. Wird das Konto gelöscht, entfernt ein täglicher Job den Eintrag; für eine Kennung ohne Konto speichert sie ohnehin nichts. Einen Eintrag nehme ich nur auf Wunsch derselben Person wieder heraus, mit demselben Werkzeug.
 
 ## 3. Audit-Trail muss bestehen
 
@@ -105,3 +107,4 @@ Wenn ich gegen diese Verpflichtung verstoße, bin ich nicht nur unzuverlässig -
 - Ergänzung 03.11.2026: Ausnahme 2c (Löschen, Reparieren und Datenminimierung ohne Lesen), Weg zur KI, ehrlicher Stand zu `pgaudit` und zur Audit-Funktion, aktuelle Begriffe
 - Ergänzung (1.3.0, 09.11.2026): gemeldete KI-Antworten (Einleitung, Abschnitt 2 letzter Absatz, Abschnitt 3 operative Regel, Abschnitt 6 Punkt 3 und der Absatz danach)
 - Ergänzung 17.12.2026: was als Nutzung zählt, wenn ein anonymes Konto nach 24 Monaten gelöscht wird (Abschnitt 2)
+- Ergänzung 18.12.2026: Widerspruch gegen die Nutzungszahlen über die Sperrliste (Abschnitt 2)

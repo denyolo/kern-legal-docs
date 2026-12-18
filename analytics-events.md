@@ -1,6 +1,6 @@
 # KERN - Pseudonymisierte Nutzungs-Metriken (Schema)
 
-**Stand:** 17.12.2026
+**Stand:** 18.12.2026
 **Geltungsbereich:** seit der Beta-Phase (Mai 2026) und darüber hinaus
 
 ---
@@ -132,7 +132,7 @@ Alle streng ohne Inhalte, nur Enums und Zahlen.
 1. App ruft die Datenbank-Funktion `log_usage_event(...)` auf
 2. Funktion liest deine User-ID aus dem Login-Token
 3. Funktion kombiniert User-ID mit einem **geheimen Salt** (nur auf dem Server)
-4. SHA-256-Hash davon wird gespeichert
+4. SHA-256-Hash davon wird gespeichert. Seit Migration 0042 speichert die Funktion nichts, wenn es das Konto zur Kennung nicht mehr gibt oder der Hash auf der Sperrliste steht (Widerspruch, siehe unten)
 
 **Eigenschaften:**
 - Der Hash ist **immer gleich** für dieselbe User-ID - wir können also Gruppen über die Zeit auswerten (z.B. „Wie viele, die in ihrer ersten Woche meditiert haben, kommen in der zweiten Woche wieder?“)
@@ -210,7 +210,7 @@ Die `admin-conduct.md`-Verpflichtung gilt sinngemäß auch für die Analytics-Ta
 
 Aktuell lässt sich das Erfassen in der App nicht abschalten. Die Einträge enthalten keine Inhalte und stehen unter einem Pseudonym statt deiner User-ID. Das ist eine Pseudonymisierung, keine Anonymisierung (Details in der Datenschutzerklärung, Abschnitt 5). Rechtsgrundlage ist unser berechtigtes Interesse, KERN stabil zu betreiben und zu verbessern (Art. 6 Abs. 1 lit. f DSGVO); du kannst widersprechen.
 
-Wenn du widersprechen möchtest, schreib uns an datenschutz@getkern.app.
+Wenn du widersprechen möchtest, schreib uns an datenschutz@getkern.app und nenn deine Kennung (Einstellungen → Sicherheit). Wir setzen dann den Hash dieser Kennung auf eine Sperrliste (`telemetry_optout`, Migration 0042, darin nur Hash und Datum). Ab dann speichert `log_usage_event` für diesen Hash nichts mehr, ohne Fehler: Die App schickt weiter und merkt nichts. Deine bisherigen Einträge unter diesem Hash löschen wir, dazu die Einträge ohne Hash aus denselben App-Sitzungen (gleiches `session_token`). Gibt es das Konto schon nicht mehr, löschen wir nur. Die Sperre gilt pro Kennung. Ereignisse, die die App ganz ohne Anmeldung schickt, tragen keinen Hash und lassen sich deshalb nicht sperren. Gibt es das Konto nicht mehr, entfernt ein täglicher Job (`telemetry-sperrliste-aufraeumen`) den Eintrag. Das geht, weil `log_usage_event` für eine Kennung ohne Konto ohnehin nichts speichert. Der Job bildet dafür die Hashes aller Konten nur, wenn die Sperrliste nicht leer ist, und vergleicht sie nur mit ihr. Fehlt das Salt, bricht er ab, statt die Liste zu leeren. Nimmst du den Widerspruch zurück, entfernen wir den Eintrag. Gelöschte Einträge kommen nicht zurück.
 
 Möchtest du KERN nicht mehr nutzen, kannst du dein Konto ganz unten in den Einstellungen löschen („Konto löschen“). Deine bisherigen `usage_events`-Einträge bleiben danach bestehen. Deiner früheren Kennung lassen sie sich dann nur zuordnen, solange diese Kennung noch anderswo steht, etwa in unseren Protokollen oder in einer E-Mail von dir, und das tun wir nur in den vier Fällen oben (Datenschutzerklärung, Abschnitte 5 und 6). Nutzt du KERN danach doch weiter, entstehen neue Einträge unter einer neuen zufälligen User-ID und damit unter einem neuen Pseudonym.
 
@@ -222,3 +222,4 @@ Möchtest du KERN nicht mehr nutzen, kannst du dein Konto ganz unten in den Eins
 - **03.11.2026** - Stand nachgezogen: 30 Event-Typen (zuletzt neu: `ai_consent`, Migration 0035), Pseudonymisierung statt „anonym“, die vier eng begrenzten Ausnahmen (Kauf-Auswertung als Summe, Konto-Reparatur, auf Wunsch der Person, rechtliche Pflicht), Konto-Löschen ehrlich beschrieben, `reflection_aborted`, `meditation_completed` und die Onboarding-Felder genauer beschrieben.
 - **(1.3.0, 09.11.2026)** - Spalten `platform` und `app_version` (Migration 0037, ältere Einträge bleiben leer) und das Ereignis `ai_consent_shown` (31 Typen). Gemeldete KI-Antworten liegen nicht hier, sondern ohne Kennung in einer eigenen Tabelle `ai_reports` (Migration 0038, Datenschutzerklärung Abschnitt 2.e).
 - **17.12.2026** - Konto-Löschen genauer: Danach lassen sich die Einträge der früheren Kennung nur zuordnen, solange diese noch anderswo steht, etwa in Protokollen oder in einer E-Mail (Datenschutzerklärung, Abschnitt 6).
+- **18.12.2026** - Widerspruch umsetzbar: Sperrliste `telemetry_optout` (Migration 0042), `log_usage_event` speichert für gesperrte Hashes und für Kennungen ohne Konto nichts mehr, ein täglicher Job entfernt Einträge gelöschter Konten. `service_role` hat auf `usage_events` nur noch `SELECT`.
