@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated: December 18, 2026**
+**Last updated: December 29, 2026**
 
 KERN is an app for inner work - and this is first and foremost about personal things. So we handle your data the way we'd want ours handled: respectfully.
 
@@ -321,7 +321,7 @@ This policy also applies to our website getkern.app.
 
 ### Newsletter
 
-At getkern.app/post you can sign up for „Post von Dennis“, our newsletter (in German). Dennis Lisk, the founder of KERN, usually writes once a month about what's on his mind, what's new in KERN and where else he talks about inner work, plus a short meditation exercise. Now and then there's an offer, only ever for KERN, for example a discount on the KERN subscription.
+At getkern.app/post you can sign up for „Post von Dennis“, our newsletter (in German). Dennis Lisk, the founder of KERN, writes about what's on his mind, what's new in KERN and where else he talks about inner work, plus a short meditation exercise. Now and then there's an offer, only ever for KERN, for example a discount on the KERN subscription.
 
 - **Sign-up with confirmation:** You only enter your email address. You then get an email with a link, and you're only signed up once you click it. That way nobody can sign you up without your knowledge.
 - **What we store:** your email address, when you signed up and when you confirmed, and your IP address when you confirm. Keila also keeps a sending log: which emails were sent to you and whether one couldn't be delivered. We don't ask for your name, and the address is not linked to your account in the app.

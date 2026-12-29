@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-**Stand: 18.12.2026**
+**Stand: 29.12.2026**
 
 KERN ist eine App für innere Arbeit - und hier geht es in erster Linie um persönliche Dinge. Deshalb behandeln wir deine Daten so, wie wir selbst behandelt werden wollen: respektvoll.
 
@@ -319,7 +319,7 @@ Diese Erklärung gilt auch für unsere Website getkern.app.
 
 ### Newsletter
 
-Auf getkern.app/post kannst du „Post von Dennis“ bestellen, unseren Newsletter. Dennis Lisk, der Gründer von KERN, schreibt dir in der Regel einmal im Monat: was ihn gerade beschäftigt, was neu ist in KERN und wo er sonst über innere Arbeit spricht, dazu eine kleine Meditationsübung. Ab und zu ist ein Angebot dabei, und zwar nur für KERN, zum Beispiel ein Rabatt auf das KERN-Abo.
+Auf getkern.app/post kannst du „Post von Dennis“ bestellen, unseren Newsletter. Dennis Lisk, der Gründer von KERN, schreibt dir, was ihn gerade beschäftigt, was neu ist in KERN und wo er sonst über innere Arbeit spricht, dazu eine kleine Meditationsübung. Ab und zu ist ein Angebot dabei, und zwar nur für KERN, zum Beispiel ein Rabatt auf das KERN-Abo.
 
 - **Anmelden mit Bestätigung:** Du gibst nur deine E-Mail-Adresse ein. Danach bekommst du eine Mail mit einem Link, und erst mit deinem Klick darauf bist du angemeldet. So kann dich niemand ohne dein Wissen eintragen.
 - **Was wir speichern:** deine E-Mail-Adresse, wann du dich angemeldet und wann du bestätigt hast, und beim Bestätigen deine IP-Adresse. Dazu führt Keila ein Versandprotokoll: welche Mails an dich gingen und ob eine nicht zugestellt werden konnte. Einen Namen fragen wir nicht ab, und mit deinem Konto in der App ist die Adresse nicht verknüpft.
