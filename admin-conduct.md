@@ -1,6 +1,6 @@
 # KERN - Admin Code of Conduct
 
-**Stand: 18.12.2026**
+**Stand: 30.12.2026**
 **Gilt für: Dennis Lisk und alle künftigen KERN-Team-Mitglieder mit technischem Datenzugriff**
 
 ---
@@ -35,7 +35,7 @@ c) **Löschen, Reparieren und Datenminimierung ohne Lesen** - wenn Daten gelösc
 
 ## 3. Audit-Trail muss bestehen
 
-**Operative Regel:** Jeder Zugriff auf User-Inhalte erfolgt ausschließlich über die SQL-Funktion `admin_inspect_user_data(target_user_id, reason)`. Sie schreibt einen Audit-Eintrag in die Tabelle `admin_access_log` und liefert die Einträge aus den Tabellen `profiles`, `reflections`, `insights`, `sessions`, `affirmations`, `goals`, `life_areas` und `blockade_meta` zurück. Die Tabellen `affirmation_practice_events`, `meditation_ratings`, `conversation_history` und `summaries` deckt sie bisher nicht ab. Bräuchte ich dort einmal Inhalte (nur nach Abschnitt 2a oder 2b), erweitere ich vorher die Funktion, damit auch dieser Zugriff protokolliert wird. Ausgenommen ist die Tabelle `ai_reports` (gemeldete KI-Antworten, Abschnitt 2, letzter Absatz): Sie hängt an keinem Konto, die Funktion passt dafür nicht. Diese Meldungen lese ich direkt, nur zu dem dort genannten Zweck.
+**Operative Regel:** Jeder Zugriff auf User-Inhalte erfolgt ausschließlich über die SQL-Funktion `admin_inspect_user_data(target_user_id, reason)`. Sie schreibt einen Audit-Eintrag in die Tabelle `admin_access_log` und liefert die Einträge aus allen Tabellen des Cloud-Backups zurück (seit Migration 0044: `profiles`, `reflections`, `insights`, `sessions`, `affirmations`, `affirmation_practice_events`, `goals`, `life_areas`, `blockade_meta`, `meditation_ratings`, `article_reads`, `conversation_history` und `summaries`). Kommt eine Tabelle dazu, erweitere ich vorher die Funktion, damit auch dieser Zugriff protokolliert wird. Ausgenommen ist die Tabelle `ai_reports` (gemeldete KI-Antworten, Abschnitt 2, letzter Absatz): Sie hängt an keinem Konto, die Funktion passt dafür nicht. Diese Meldungen lese ich direkt, nur zu dem dort genannten Zweck.
 
 **Aufruf-Beispiel** (im Supabase SQL Editor):
 
@@ -108,3 +108,4 @@ Wenn ich gegen diese Verpflichtung verstoße, bin ich nicht nur unzuverlässig -
 - Ergänzung (1.3.0, 09.11.2026): gemeldete KI-Antworten (Einleitung, Abschnitt 2 letzter Absatz, Abschnitt 3 operative Regel, Abschnitt 6 Punkt 3 und der Absatz danach)
 - Ergänzung 17.12.2026: was als Nutzung zählt, wenn ein anonymes Konto nach 24 Monaten gelöscht wird (Abschnitt 2)
 - Ergänzung 18.12.2026: Widerspruch gegen die Nutzungszahlen über die Sperrliste (Abschnitt 2)
+- Ergänzung 30.12.2026: `admin_inspect_user_data` deckt alle Tabellen des Backups ab (Abschnitt 3)

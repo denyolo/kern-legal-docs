@@ -1,6 +1,6 @@
 # KERN - Pseudonymisierte Nutzungs-Metriken (Schema)
 
-**Stand:** 18.12.2026
+**Stand:** 30.12.2026
 **Geltungsbereich:** seit der Beta-Phase (Mai 2026) und darüber hinaus
 
 ---
@@ -120,7 +120,7 @@ Alle streng ohne Inhalte, nur Enums und Zahlen.
 | `paywall_viewed` | Die Abo-Seite wurde geöffnet | `category`: von wo (z.B. eine gesperrte Meditation oder das Ende von Kurs 1) |
 | `reflection_summary_failed` | Die Zusammenfassung einer Reflexion hat nicht geklappt | `category`: `free` oder `guided`, `numeric_1`: Fehlerart (kein Inhalt) |
 | `explainer_started` / `explainer_ended` / `explainer_cta` | Erklärvideo gestartet, beendet, Knopf am Ende | Herkunft; beim Ende zusätzlich, wie es endete (zu Ende geschaut, übersprungen, geschlossen, Fehler) und die geschauten Sekunden; beim Knopf, welcher Knopf |
-| `share_opened` | Das Weiterempfehlen-Fenster wurde geöffnet | `category`: Ort, `numeric_1`: 1 = wirklich geteilt |
+| `share_opened` | Das Weiterempfehlen-Fenster wurde geöffnet | `category`: Ort, `numeric_1`: am iPhone 1 = geteilt, 0 = nicht geteilt. Auf Android steht dort immer 1, auch wenn nichts geteilt wurde: Das System meldet es der App nicht. |
 | `ai_consent` | Die Frage nach der Erlaubnis für die KI wurde beantwortet | `category`: wo gefragt wurde, `numeric_1`: 1 = Einverstanden, 0 = Nicht jetzt |
 | `ai_consent_shown` | Das Fenster mit der Frage nach der Erlaubnis für die KI ist erschienen (seit 1.3.0) | `category`: wo gefragt wurde |
 | `next_course_card_viewed` / `next_course_card_tapped` | Die Karte zum nächsten Kurs wurde gesehen oder angetippt | `category`: nächster Kurs, `numeric_1`: Tage seit Abschluss von Kurs 1; beim Antippen zusätzlich `numeric_2`: ob die Angebotszeile sichtbar war |
@@ -223,3 +223,4 @@ Möchtest du KERN nicht mehr nutzen, kannst du dein Konto ganz unten in den Eins
 - **(1.3.0, 09.11.2026)** - Spalten `platform` und `app_version` (Migration 0037, ältere Einträge bleiben leer) und das Ereignis `ai_consent_shown` (31 Typen). Gemeldete KI-Antworten liegen nicht hier, sondern ohne Kennung in einer eigenen Tabelle `ai_reports` (Migration 0038, Datenschutzerklärung Abschnitt 2.e).
 - **17.12.2026** - Konto-Löschen genauer: Danach lassen sich die Einträge der früheren Kennung nur zuordnen, solange diese noch anderswo steht, etwa in Protokollen oder in einer E-Mail (Datenschutzerklärung, Abschnitt 6).
 - **18.12.2026** - Widerspruch umsetzbar: Sperrliste `telemetry_optout` (Migration 0042), `log_usage_event` speichert für gesperrte Hashes und für Kennungen ohne Konto nichts mehr, ein täglicher Job entfernt Einträge gelöschter Konten. `service_role` hat auf `usage_events` nur noch `SELECT`.
+- **30.12.2026** - `share_opened` genauer: Auf Android sagt `numeric_1` nicht, ob wirklich geteilt wurde.
