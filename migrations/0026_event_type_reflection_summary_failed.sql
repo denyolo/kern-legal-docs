@@ -6,7 +6,7 @@
 -- event_type zuerst chk_event_type erweitern (Vorlage: 0025).
 --
 -- Zweck: misst, WIE OFT die Reflexions-Synthese scheitert und der Nutzer den
--- ehrlichen generationFailed-Screen sieht (Sebastian-Meldung, Tag 120). Die Rate
+-- ehrlichen generationFailed-Screen sieht (Tester-Meldung, Tag 120). Die Rate
 -- war bis hier NICHT messbar (kein Event existierte). Feuert erst NACH dem
 -- Nachversuch (Fix A) = echte user-facing Fehlerquote.
 --   category  = 'free' (generateStructuredSummary) | 'guided' (generateGuidedReflectionSummary)
